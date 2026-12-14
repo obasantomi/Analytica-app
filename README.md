@@ -20,7 +20,7 @@ An AI-powered learning platform for aspiring data analysts. Analytica turns real
 
 - **Next.js (App Router) and TypeScript** across the marketing site, onboarding, dashboard and API routes.
 - **PostgreSQL with Prisma** for users, projects, submissions and skill history.
-- **NextAuth** with Google sign-in and protected sessions.
+- **NextAuth** with Google and email/password sign-in, and protected sessions.
 - **Gemini (`@google/genai`)** for project generation, feedback and mentoring. Output is generated against a JSON schema derived from the same Zod schema that validates it, so malformed AI output is rejected instead of rendering half a project.
 - **On-demand CSV export.** Projects store the dataset query, not the data, so downloads are rebuilt from the World Bank source when requested.
 - **Framer Motion** for a scrollytelling landing page, and **Recharts** for the skill radar and charts.
